@@ -1,0 +1,18 @@
+# Зависимости и артефакты сборки
+node_modules
+dist
+dist-ssr
+coverage
+
+# Локальные env-файлы (пример остаётся в репозитории)
+.env
+.env.*
+!.env.example
+
+# Локальные файлы редактора и ОС
+*.local
+*.log
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
